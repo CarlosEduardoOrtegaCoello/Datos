@@ -1,0 +1,4 @@
+nombre: Carlos Eduardo Ortega Coello
+edad: 18 años 
+especialidad: redes digitales 
+universidad: utez
